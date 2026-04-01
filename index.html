@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gamified Hiring - EdTech</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>🎮 Hiring Challenge</h1>
+  <p class="subtitle">Marketing Fresher - EdTech</p>
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="stage active" id="stage1">
+    <h2>Level 1: Explorer</h2>
+    <input type="text" id="name" placeholder="Enter your name">
+    <button onclick="nextStage()">Start</button>
+  </div>
+
+  <div class="stage" id="stage2">
+    <h2>Level 2: Analyst</h2>
+    <p>Goal of digital marketing?</p>
+    <select id="quiz">
+      <option>Brand awareness</option>
+      <option>Sales</option>
+      <option>Engagement</option>
+    </select>
+    <button onclick="nextStage()">Next</button>
+  </div>
+
+  <div class="stage" id="stage3">
+    <h2>Level 3: Strategist</h2>
+    <textarea id="tagline" placeholder="Write a tagline"></textarea>
+    <button onclick="nextStage()">Submit</button>
+  </div>
+
+  <div class="stage" id="stage4">
+    <h2>Level 4: Creator</h2>
+    <textarea id="post" placeholder="Write Instagram post"></textarea>
+    <button onclick="nextStage()">Next</button>
+  </div>
+
+  <div class="stage" id="stage5">
+    <h2>Final Level</h2>
+    <textarea id="final" placeholder="Why should we hire you?"></textarea>
+    <button onclick="finish()">Finish</button>
+  </div>
+
+  <div class="stage" id="result">
+    <h2>🎉 Completed</h2>
+    <p id="resultText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
